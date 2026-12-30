@@ -19,8 +19,6 @@ The **MITRA Tibetan Lexicon**, the **MITRA Sanskrit Lexicon**, the **MITRA Chine
 | MITRA Chinese Lexicon (2026.11.19) | [mitra-stardict-chn-lexicon-2026.zip](https://dharmamitra.org/pub/dictionaries/mitra-stardict-chn-lexicon-2026.zip) (232 MB) | [mitra-appledict-chn-lexicon-2026.zip](https://dharmamitra.org/pub/dictionaries/mitra-appledict-chn-lexicon-2026.zip) (376 MB) |
 | MITRA Pali Lexicon (2026.11.19) | [mitra-stardict-pli-lexicon-2026.zip](https://dharmamitra.org/pub/dictionaries/mitra-stardict-pli-lexicon-2026.zip) (36 MB) | [mitra-appledict-pli-lexicon-2026.zip](https://dharmamitra.org/pub/dictionaries/mitra-appledict-pli-lexicon-2026.zip) (87 MB) |
 
-SHA-256 checksums: [SHA256SUMS-lexicon-2026.txt](https://dharmamitra.org/pub/dictionaries/SHA256SUMS-lexicon-2026.txt)
-
 After unzipping, the StarDict versions take about 384 MB (Tibetan), 293 MB (Sanskrit), 234 MB (Chinese) and 39 MB (Pali). Installed, the macOS versions take 626 MB, 607 MB, 372 MB and 115 MB.
 
 ### Statistics
@@ -75,8 +73,6 @@ Each entry opens with the list of all renderings in the other language, ranked b
 | Tibetan → Chinese | 320,516 | 2,132,221 | [mitra-stardict-tib-chn-2026-09-26.zip](https://dharmamitra.org/pub/dictionaries/mitra-stardict-tib-chn-2026-09-26.zip) (164 MB) | [mitra-appledict-tib-chn-2026-09-26.zip](https://dharmamitra.org/pub/dictionaries/mitra-appledict-tib-chn-2026-09-26.zip) (469 MB) |
 | Sanskrit → Chinese | 166,315 | 1,347,447 | [mitra-stardict-skt-chn-2026-09-26.zip](https://dharmamitra.org/pub/dictionaries/mitra-stardict-skt-chn-2026-09-26.zip) (44 MB) | [mitra-appledict-skt-chn-2026-09-26.zip](https://dharmamitra.org/pub/dictionaries/mitra-appledict-skt-chn-2026-09-26.zip) (173 MB) |
 | Chinese → Sanskrit | 99,230 | 1,347,447 | [mitra-stardict-chn-skt-2026-09-26.zip](https://dharmamitra.org/pub/dictionaries/mitra-stardict-chn-skt-2026-09-26.zip) (40 MB) | [mitra-appledict-chn-skt-2026-09-26.zip](https://dharmamitra.org/pub/dictionaries/mitra-appledict-chn-skt-2026-09-26.zip) (105 MB) |
-
-SHA-256 checksums: [SHA256SUMS-pairwise-2026-09-26.txt](https://dharmamitra.org/pub/dictionaries/SHA256SUMS-pairwise-2026-09-26.txt)
 
 - **Aligned occurrences** counts the aligned word pairs behind a direction; both directions of a language pair share them.
 - **Tibetan** headwords can be looked up in Wylie or in Tibetan script, with or without the final tsheg.
